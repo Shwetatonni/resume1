@@ -1,0 +1,30 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; background: #eef1f7; color: #222; line-height: 1.5; }
+
+.card { max-width: 800px; margin: 20px auto; background: #fff; padding: 32px; box-shadow: 0 2px 12px rgba(0,0,0,.1); }
+
+/* Home page */
+.home { text-align: center; }
+.home img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin-bottom: 16px; }
+.home p { margin-bottom: 20px; }
+
+.btn { display: inline-block; margin: 6px; padding: 10px 22px; background: #1a3c9c; color: #fff; border: 0; border-radius: 6px; text-decoration: none; font-size: 15px; cursor: pointer; }
+
+/* Resume page */
+header { display: flex; justify-content: space-between; gap: 16px; }
+header img { width: 110px; height: 110px; object-fit: cover; }
+h2 { color: #1a3c9c; font-size: 18px; border-bottom: 2px solid #1a3c9c; margin: 20px 0 8px; }
+a { color: #1a3c9c; overflow-wrap: anywhere; }
+.actions { text-align: center; margin: 16px; }
+
+@media (max-width: 500px) {
+  .card { margin: 0; padding: 20px; }
+  header img { width: 85px; height: 85px; }
+}
+
+/* Save as PDF */
+@media print {
+  body { background: #fff; }
+  .card { box-shadow: none; margin: 0; padding: 0; }
+  .actions { display: none; }
+}
